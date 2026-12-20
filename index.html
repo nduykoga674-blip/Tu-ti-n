@@ -8,6 +8,13 @@
 <link rel="icon" type="image/png" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
 <meta name="theme-color" content="#7fd13b">
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', function () {
+    navigator.serviceWorker.register('sw.js').catch(function () {});
+  });
+}
+</script>
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="claude:search" content="A side-view action game on a large grassy map where a swordsman walks with a joystick while the camera follows him among scattered trees. Playable on phone in landscape full screen or with keyboard arrows and WASD. Looks like a 2D anime fantasy RPG game.">
